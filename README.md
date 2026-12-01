@@ -43,6 +43,8 @@ bash
 python promedio.py
 El script calcula el promedio de una lista de números y valida que la lista no esté vacía y que todos los elementos sean numéricos.
 
+## Contenido del repositorio
+text```
 Ejemplo de función incluida
 python
 def calcular_promedio(numeros):
@@ -95,4 +97,5 @@ Responsabilidad: asumir las consecuencias sociales del uso de la tecnología.
 
 Autor
 ESTEFANIA GISSELLA GRIJALVA ENRIQUEZ
+
 
